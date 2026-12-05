@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- NewStart NL logo: a warm house with a rising sun -->
+  <rect width="64" height="64" rx="16" fill="#C45116"/>
+  <circle cx="46" cy="18" r="7" fill="#F4A261"/>
+  <path d="M14 34 L32 18 L50 34 V50 a2 2 0 0 1 -2 2 H16 a2 2 0 0 1 -2 -2 Z" fill="#FFF8F0"/>
+  <rect x="27" y="38" width="10" height="14" rx="2" fill="#C45116"/>
+</svg>

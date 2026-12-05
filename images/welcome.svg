@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <!-- Welcome illustration: a home with people of different backgrounds -->
+
+  <!-- Background circle and sun -->
+  <circle cx="200" cy="160" r="150" fill="#FCE4CF"/>
+  <circle cx="312" cy="72" r="26" fill="#F4A261"/>
+
+  <!-- House -->
+  <path d="M122 152 L200 88 L278 152 V250 H122 Z" fill="#FFFFFF"/>
+  <path d="M108 158 L200 82 L292 158" fill="none" stroke="#C45116" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="182" y="192" width="36" height="58" rx="6" fill="#C45116"/>
+  <rect x="142" y="170" width="28" height="28" rx="4" fill="#F4A261"/>
+  <rect x="230" y="170" width="28" height="28" rx="4" fill="#F4A261"/>
+
+  <!-- Ground -->
+  <rect x="50" y="250" width="300" height="10" rx="5" fill="#38271F" opacity="0.15"/>
+
+  <!-- Person 1 (adult) -->
+  <circle cx="88" cy="196" r="16" fill="#8D5524"/>
+  <rect x="68" y="216" width="40" height="38" rx="18" fill="#C45116"/>
+
+  <!-- Person 2 (child) -->
+  <circle cx="128" cy="216" r="11" fill="#C68642"/>
+  <rect x="114" y="230" width="28" height="24" rx="12" fill="#F4A261"/>
+
+  <!-- Person 3 (adult) -->
+  <circle cx="312" cy="196" r="16" fill="#E0AC69"/>
+  <rect x="292" y="216" width="40" height="38" rx="18" fill="#38271F"/>
+
+  <!-- Small hearts: welcome -->
+  <path d="M100 120 c-6 -8 -18 -2 -12 8 l12 10 l12 -10 c6 -10 -6 -16 -12 -8 Z" fill="#C45116" opacity="0.8"/>
+  <path d="M300 140 c-4 -5 -12 -1 -8 5 l8 7 l8 -7 c4 -6 -4 -10 -8 -5 Z" fill="#F4A261"/>
+</svg>
