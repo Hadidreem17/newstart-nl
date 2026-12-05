@@ -27,16 +27,32 @@ my-first-project/
 │   └── resources.html
 ├── css/
 │   └── style.css       One shared stylesheet for all pages
-└── images/
-    ├── logo.svg        Logo (house with a rising sun)
-    └── welcome.svg     Welcome illustration
+├── images/
+│   ├── logo.svg        Logo (house with a rising sun)
+│   └── welcome.svg     Welcome illustration
+├── CLAUDE.md           Project rules for Claude Code
+└── README.md           This file
 ```
 
 ## How to open the website
 
-1. Open the project folder.
-2. Double-click `index.html`. It opens in your browser.
-3. Or, in VS Code: install the **Live Server** extension, right-click `index.html` and choose **Open with Live Server**.
+**Option 1 – Local web server (recommended)**
+
+From the project folder, run:
+
+```
+python -m http.server 5500
+```
+
+Then open http://localhost:5500 in your browser. Stop the server with `Ctrl + C`.
+
+**Option 2 – VS Code Live Server**
+
+Install the **Live Server** extension, right-click `index.html` and choose **Open with Live Server**.
+
+**Option 3 – Open the file directly**
+
+Double-click `index.html`. This works for a quick look.
 
 ## Color palette
 
@@ -59,7 +75,7 @@ my-first-project/
 
 ## What I learned
 
-_Write here what you learned while building this project._
+I learned how to use Claude Code.
 
 ## Ideas for later
 
@@ -67,3 +83,17 @@ _Write here what you learned while building this project._
 - Add a contact form.
 - Add JavaScript, for example to remember the chosen language.
 - Publish the site with GitHub Pages.
+
+## About me as a developer
+
+I am a student at HackYourFuture in the Netherlands, where I am learning
+web development and how to work effectively with AI coding agents.
+
+I am currently practising:
+
+- HTML and CSS
+- Git and GitHub
+- Claude Code (AI-assisted development)
+
+I created NewStart NL to help newcomers to the Netherlands find useful
+information and resources.
