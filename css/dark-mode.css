@@ -1,0 +1,152 @@
+/* =========================================================
+   NewStart NL – Dark mode
+   Loaded after style.css. Dark colors are only used when
+   js/theme.js sets <html data-theme="dark">.
+   Light mode is defined in style.css and is not changed here.
+   ========================================================= */
+
+/* ---------- 1. Toggle button (used in both themes) ---------- */
+
+/* Groups the language switch and the theme button in the header */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;  /* big enough to tap on a phone */
+  min-height: 2.25rem;
+  padding: 0.25rem 0.75rem;
+  font: inherit;
+  font-size: 1.1rem;
+  line-height: 1;
+  color: var(--dark-brown);
+  background: transparent;
+  border: 2px solid var(--soft-orange);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: var(--light-peach);
+}
+
+/* The button is hidden until JavaScript runs.
+   Without this rule, display: inline-flex would show it anyway. */
+.theme-toggle[hidden] {
+  display: none;
+}
+
+/* ---------- 2. Dark theme colors ---------- */
+/* Contrast (WCAG AA needs 4.5:1 for normal text):
+   - Warm Cream on --dark-bg        ≈ 15.5:1
+   - Warm Cream on --dark-surface   ≈ 13.5:1
+   - Soft Orange on --dark-surface  ≈ 6.9:1
+   - Soft Orange on --dark-surface-alt ≈ 5.5:1
+   Dutch Orange text on dark brown is only ≈ 3:1, so dark mode
+   uses Soft Orange for links and accents. */
+html[data-theme="dark"] {
+  --dark-bg: #2A1D17;
+  --dark-surface: #38271F;       /* same as Dark Brown */
+  --dark-surface-alt: #4A362C;
+  --dark-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+
+  color-scheme: dark; /* dark scrollbars and form controls */
+}
+
+html[data-theme="dark"] body {
+  color: var(--warm-cream);
+  background-color: var(--dark-bg);
+}
+
+/* Links */
+html[data-theme="dark"] a {
+  color: var(--warm-cream);
+  text-decoration-color: var(--soft-orange);
+}
+
+html[data-theme="dark"] :focus-visible {
+  outline-color: var(--soft-orange);
+}
+
+html[data-theme="dark"] .skip-link {
+  background: var(--dark-surface);
+}
+
+/* Header and navigation */
+html[data-theme="dark"] .site-header {
+  background: var(--dark-surface);
+  border-bottom-color: var(--soft-orange);
+}
+
+html[data-theme="dark"] .main-nav a:hover,
+html[data-theme="dark"] .main-nav a[aria-current="page"] {
+  border-bottom-color: var(--soft-orange);
+}
+
+html[data-theme="dark"] .lang-switch a[aria-current="true"],
+html[data-theme="dark"] .lang-switch a:hover {
+  background: var(--dark-surface-alt);
+}
+
+html[data-theme="dark"] .theme-toggle {
+  color: var(--warm-cream);
+}
+
+html[data-theme="dark"] .theme-toggle:hover {
+  background: var(--dark-surface-alt);
+}
+
+/* Buttons: Dutch Orange with white text stays (≈ 4.6:1) */
+html[data-theme="dark"] .button {
+  color: var(--white);
+}
+
+html[data-theme="dark"] .button-secondary {
+  color: var(--warm-cream);
+  background: var(--dark-surface);
+}
+
+html[data-theme="dark"] .button-secondary:hover {
+  background: var(--dark-surface-alt);
+}
+
+/* Hero and sections */
+html[data-theme="dark"] .eyebrow,
+html[data-theme="dark"] .card-icon {
+  background: var(--dark-surface-alt);
+}
+
+html[data-theme="dark"] .section-peach {
+  background: var(--dark-surface);
+}
+
+html[data-theme="dark"] .section-title::after {
+  background: var(--soft-orange);
+}
+
+/* Cards and notice boxes */
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .notice,
+html[data-theme="dark"] .lang-card {
+  background: var(--dark-surface-alt);
+  box-shadow: var(--dark-shadow);
+}
+
+html[data-theme="dark"] .card a {
+  color: var(--soft-orange);
+}
+
+html[data-theme="dark"] .notice {
+  border-left-color: var(--soft-orange);
+}
+
+/* Footer */
+html[data-theme="dark"] .site-footer {
+  background: var(--dark-surface);
+  border-top: 1px solid var(--dark-surface-alt);
+}
