@@ -11,6 +11,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dark-mode.css">
+  <script src="../js/theme.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -28,10 +30,15 @@
           <li><a href="resources.html">Useful links</a></li>
         </ul>
       </nav>
+      <div class="header-actions">
       <nav class="lang-switch" aria-label="Language">
         <a href="index.html" aria-current="true" aria-label="English">EN</a>
         <a href="../nl/index.html" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a>
       </nav>
+      <button class="theme-toggle" type="button" hidden aria-pressed="false" aria-label="Dark mode">
+        <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+      </button>
+      </div>
     </div>
   </header>
 

@@ -10,7 +10,7 @@ It gives simple explanations about the first practical steps and links to offici
 
 - HTML5 (semantic tags such as `header`, `nav`, `main`, `section`, `footer`)
 - CSS3 (CSS variables, Flexbox, Grid, media queries)
-- No JavaScript
+- Plain JavaScript for the dark mode toggle (no frameworks or libraries)
 
 ## Project structure
 
@@ -26,7 +26,10 @@ my-first-project/
 │   ├── living.html
 │   └── resources.html
 ├── css/
-│   └── style.css       One shared stylesheet for all pages
+│   ├── style.css       Main stylesheet for all pages
+│   └── dark-mode.css   Dark mode colors and the toggle button
+├── js/
+│   └── theme.js        Dark mode toggle (remembers the visitor's choice)
 ├── images/
 │   ├── logo.svg        Logo (house with a rising sun)
 │   └── welcome.svg     Welcome illustration
@@ -72,6 +75,15 @@ Double-click `index.html`. This works for a quick look.
 - Every page has a `lang` attribute, a "skip to content" link and visible focus outlines.
 - Decorative icons are hidden from screen readers (`aria-hidden="true"`).
 - Layout is mobile-first and works on phones, tablets and desktops.
+
+## Dark mode
+
+Click the 🌙 / ☀️ button in the header to switch between light and dark mode.
+
+- The choice is saved in the browser (`localStorage`), so it stays the same on every page and after a reload.
+- With no saved choice, the site follows the device setting (`prefers-color-scheme`).
+- Without JavaScript, the button is hidden and the site shows the normal light theme.
+- Dark mode uses Soft Orange (`#F4A261`) for links, because Dutch Orange on a dark background does not have enough contrast.
 
 ## What I learned
 
